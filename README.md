@@ -37,3 +37,9 @@ https://www.natesilver.net/p/ai-is-moving-way-too-fast
 > Some of the eerie feeling is selfish, like the Titanic is about to crash, but I’ve secured a prime spot in one of the lifeboats. Right now, things are great; we humans are in charge. But what if/when LLMs develop great aesthetic/research taste? I’ve already been burned too many times by “the models are bad at this,” only to find out they just weren’t good at it yet. If the world got stuck in late 2026, the situation would be highly favorable, but AI capabilities growth continues to meet or exceed timelines that would have struck most people as unreasonable, so I’m not sure how long that will last.
 
 > AI tools in late 2026 are much better than a year ago, and a year ago they were much better than they were two years ago. I’m not sure, from a technical standpoint, whether the growth in AI capabilities is linear, exponential, superlinear, or sublinear. I’m also not sure it matters. It hasn’t stalled out, and it’s plausibly too fast for the political system to handle. And yet, the notion of a “handover” to AI seems worse on basically every level. The current situation is increasingly unhinged. It seems insane to me that OpenAI, Anthropic, and other labs are racing toward recursive superintelligence when they don’t really have a confident plan to control it, let alone align it with broader human interests.
+
+# May 2016
+
+https://www.youtube.com/watch?v=EUjc1WuyPT8
+
+This has aged well! It would not have resonated the same way, had I seen it at the time.
